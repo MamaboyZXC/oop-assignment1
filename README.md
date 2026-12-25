@@ -1,6 +1,6 @@
 # OOP Assignment 1 — FootballPlayer & Team (Variant 8)
 
-CS 2155 Object-Oriented Programming (Java) — Assignment 1: Classes and Methods.
+IT 2610 Object-Oriented Programming (Java) — Assignment 1: Classes and Methods.
 
 ## Overview
 
